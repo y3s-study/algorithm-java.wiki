@@ -86,5 +86,5 @@ public class ZTest {
 - `assertEquals(a, b)` : a와 b의 값이 같은지 확인 (동등성 확인)
 - `assertSame(a, b)` : a와 b가 같은 객체인지 확인 (동일성 확인)
 - `assertNull(a)` : a가 null인지 확인
-- `assertNotNull(a)` : a가 null이 아닌지 확인\
+- `assertNotNull(a)` : a가 null이 아닌지 확인
 - ...
